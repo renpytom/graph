@@ -11,5 +11,7 @@ The rest of the game is:
 - [game/script.rpy](game/script.rpy), a demo with a page of graphs for each feature of the library, and the code that
   makes them.
 - [game/tests.rpy](game/tests.rpy), the library's tests.
+- [game/gui.rpy](game/gui.rpy), [game/screens.rpy](game/screens.rpy), [game/options.rpy](game/options.rpy), and
+  [game/gui](game/gui), the default interface Ren'Py gives a new project, unchanged apart from the game's name.
 
 The comments at the top of each file say how to run it.

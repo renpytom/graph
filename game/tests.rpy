@@ -392,6 +392,12 @@ label graph_tests_story:
 
 testsuite graph:
 
+    # The game opens on the main menu, where there is no rollback or loading, so start it. This also recovers when a
+    # test leaves the game at the main menu.
+    before testcase:
+        if screen "main_menu":
+            click "Start"
+
     after testcase:
         run Function(renpy.unlink_save, graph_tests.save_slot)
 

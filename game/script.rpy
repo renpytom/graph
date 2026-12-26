@@ -4,10 +4,6 @@
 #
 # Each page shows one or more graphs, made by the code below.
 
-define config.screen_width = 1280
-define config.screen_height = 720
-define config.window_title = "Graph Demo"
-
 # The two themes of the Themes page. A game that wants every graph to look like one of these would set
 # graph.default_theme to it.
 define graph_demo.paper = graph.Theme(
@@ -426,9 +422,6 @@ screen graph_demo(first="Lines"):
         style "graph_demo_caption"
         ypos 646
         xsize 1160
-
-label main_menu:
-    return
 
 label start:
     call screen graph_demo(first=__import__("os").environ.get("GRAPH_DEMO_PAGE", "Lines"))
